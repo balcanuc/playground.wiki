@@ -6,7 +6,7 @@ This is just to **test** _github_ `features`
 2. two 
 3. three
 4. four
-6. six
+5. five
 
 * unordered 1
 * unordered 2
